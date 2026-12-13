@@ -1,0 +1,166 @@
+.income-chart {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    padding: 16px 20px 12px;
+    border: 1px solid #edf0f3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, .08);
+    font-family: Arial, sans-serif;
+}
+
+.income-chart-label {
+    display: block;
+    margin: 0 0 12px;
+    color: #111;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.income-chart-plot {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+.income-chart-plot text {
+    fill: #303744;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.income-chart-plot .grid-line {
+    stroke: #e7ebef;
+    stroke-width: 1;
+}
+
+.income-chart-plot .revenue-line {
+    fill: none;
+    stroke: #00a126;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 3;
+}
+
+.income-chart-plot .revenue-point {
+    fill: #fff;
+    stroke: #00a126;
+    stroke-width: 2.5;
+}
+
+.content-row-2 {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(340px, 1fr);
+    align-items: stretch;
+    gap: 20px;
+}
+
+.bike-status {
+    box-sizing: border-box;
+    min-width: 0;
+    padding: 16px 20px;
+    border: 1px solid #edf0f3;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(23, 43, 77, .08);
+    color: #111;
+    font-family: Arial, sans-serif;
+}
+
+.bike-status h2 {
+    margin: 0 0 16px;
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.bike-status h2 span {
+    color: #626b78;
+    font-weight: 400;
+}
+
+.bike-status-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.bike-status-donut {
+    display: grid;
+    flex: 0 0 160px;
+    width: 160px;
+    height: 160px;
+    place-items: center;
+    border-radius: 50%;
+    background: conic-gradient(#35cf49 0% 53%, #4aa8f5 53% 88%, #ffcf31 88% 95%, #ff484f 95% 100%);
+}
+
+.bike-status-total {
+    display: flex;
+    width: 112px;
+    height: 112px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.bike-status-total strong {
+    font-size: 26px;
+    line-height: 1.15;
+}
+
+.bike-status-total span {
+    font-size: 14px;
+}
+
+.bike-status-legend {
+    display: grid;
+    flex: 1;
+    gap: 13px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 14px;
+}
+
+.bike-status-legend li,
+.bike-status-name {
+    display: flex;
+    align-items: center;
+}
+
+.bike-status-legend li {
+    justify-content: space-between;
+    gap: 12px;
+    white-space: nowrap;
+}
+
+.bike-status-name {
+    gap: 9px;
+}
+
+.status-dot {
+    width: 13px;
+    height: 13px;
+    flex: 0 0 13px;
+    border-radius: 4px;
+}
+
+.status-dot.renting { background: #18b83b; }
+.status-dot.ready { background: #43a5f5; }
+.status-dot.maintenance { background: #ffcc29; }
+.status-dot.inactive { background: #ff414b; }
+
+@media (max-width: 900px) {
+    .content-row-2 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 520px) {
+    .bike-status { padding: 15px; }
+    .bike-status-content { flex-wrap: wrap; justify-content: center; }
+    .bike-status-legend { min-width: 220px; }
+}

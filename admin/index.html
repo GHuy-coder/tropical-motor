@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="leftside">
+        <header>
+            <img src="" alt="" id="logo">
+        </header>
+
+            <span class="nav-item"><a href="#"> Tổng quan</a></span>
+            <span class="nav-item"><a href="#"> Đơn thuê xe</a></span>
+            <span class="nav-item"><a href="#"> Xe & thiết bị</a></span>
+            <span class="nav-item"><a href="#"> Trạm/Cửa hàng</a></span>
+            <span class="nav-item"><a href="#"> Giá & gói thuê</a></span>
+            <span class="nav-item"><a href="#"> Khách hàng</a></span>
+            <span class="nav-item"><a href="#"> Nhân viên</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+    </div>
+
+    <div class="rightside">
+        <header>
+            <div class="time">
+                <h1>Tổng quan</h1>
+                <span class="date">Thứ 2, 12/06/2024</span>
+                <span class="update">Cập nhật lúc 14:30</span>
+            </div>
+            <navbar class="user-info">
+                <div class="user-destination">
+                    <a href="#">Tất cả trạm</a>
+                </div>
+                <span class="user-date"><a href="#">7 ngày gần nhất</a></span>
+                <span class="user-nofication"><a href="#">1</a></span>
+                <div class="user-account">
+                    <img src="" alt="">
+                    <div class="user-name">
+                        <span>Nguyễn Văn A</span>
+                        <span>Quản trị viên</span>
+                    </div>
+                </div>
+            </navbar>
+        </header>
+
+
+        <div class ="content-row-1">
+            <div class="content-tax">
+                <img src="" alt="">
+                <span class="content-label">Đơn thuê</span>
+                <span class="content-value">186</span>
+                <span class="content-change">+5%</span>
+                <span class="content-change-label">so với 7 ngày trước</span>
+            </div>
+
+            <div class="content-income">
+                <img src="" alt="">
+                <span class="content-label">Doanh thu</span>
+                <span class="content-value">46.800.000</span>
+                <span class="content-change">+18%</span>
+            </div>
+
+            <div class="bike-rent">
+                <img src="" alt="">
+                <span class="content-label">Xe đang thuê</span>
+                <span class="content-value">64/120</span>
+                <span class="content-bar-process">+53%</span>
+                <label class="content-bar">
+                    <div class="content-bar-fill"></div>
+                </label>
+            </div>
+
+            <div class="problem-need-to-solve">
+                <img src="" alt="">
+                <span class="content-label">Cần xử lý</span>
+                <span class="content-value-warning">5</span>
+            </div>
+        </div>
+
+
+        <div class="content-row-2">
+            <div class="income-chart">
+                <div class="income-chart-header">
+                    <span class="income-chart-label">Doanh thu theo ngày</span>
+                </div>
+                <svg class="income-chart-plot" viewBox="0 0 620 205" role="img" aria-label="Biểu đồ doanh thu từ ngày 02/12 đến 08/12">
+                    <defs><linearGradient id="income-area" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#20bf55" stop-opacity=".28" /><stop offset="100%" stop-color="#20bf55" stop-opacity=".04" /></linearGradient></defs>
+                    <g class="grid-line">
+                        <line x1="105" y1="20" x2="592" y2="20" /><line x1="105" y1="56" x2="592" y2="56" /><line x1="105" y1="92" x2="592" y2="92" /><line x1="105" y1="128" x2="592" y2="128" /><line x1="105" y1="164" x2="592" y2="164" />
+                    </g>
+                    <g text-anchor="end"><text x="94" y="25">12.000.000₫</text><text x="94" y="61">9.000.000₫</text><text x="94" y="97">6.000.000₫</text><text x="94" y="133">3.000.000₫</text><text x="94" y="169">0</text></g>
+                    <path d="M124 164 L124 126 L194 108 L264 104 L334 84 L404 60 L474 90 L544 65 L544 164 Z" fill="url(#income-area)" />
+                    <path class="revenue-line" d="M124 126 L194 108 L264 104 L334 84 L404 60 L474 90 L544 65" />
+                    <g><circle class="revenue-point" cx="124" cy="126" r="4" /><circle class="revenue-point" cx="194" cy="108" r="4" /><circle class="revenue-point" cx="264" cy="104" r="4" /><circle class="revenue-point" cx="334" cy="84" r="4" /><circle class="revenue-point" cx="404" cy="60" r="4" /><circle class="revenue-point" cx="474" cy="90" r="4" /><circle class="revenue-point" cx="544" cy="65" r="4" /></g>
+                    <g text-anchor="middle"><text x="124" y="188">02/12</text><text x="194" y="188">03/12</text><text x="264" y="188">04/12</text><text x="334" y="188">05/12</text><text x="404" y="188">06/12</text><text x="474" y="188">07/12</text><text x="544" y="188">08/12</text></g>
+                </svg>
+            </div>
+            <section class="bike-status" aria-labelledby="bike-status-title">
+                <h2 id="bike-status-title">Trạng thái xe <span>(120)</span></h2>
+                <div class="bike-status-content">
+                    <div class="bike-status-donut" role="img" aria-label="120 xe: 64 đang thuê, 42 sẵn sàng, 8 đang bảo dưỡng, 6 ngoài hoạt động">
+                        <div class="bike-status-total"><strong>120</strong><span>Xe</span></div>
+                    </div>
+                    <ul class="bike-status-legend">
+                        <li><span class="bike-status-name"><i class="status-dot renting"></i>Đang thuê</span><span>64 (53%)</span></li>
+                        <li><span class="bike-status-name"><i class="status-dot ready"></i>Sẵn sàng</span><span>42 (35%)</span></li>
+                        <li><span class="bike-status-name"><i class="status-dot maintenance"></i>Đang bảo dưỡng</span><span>8 (7%)</span></li>
+                        <li><span class="bike-status-name"><i class="status-dot inactive"></i>Ngoài hoạt động</span><span>6 (5%)</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <div class="orders-by-status">
+                <h2>Đơn theo trạng thái</h2>
+                <ul class="orders-by-status-list">
+                    <li><span class="orders-by-status-name"><i class="status-dot pending"></i>Đang sử dụng</span><span>64</span></li>
+                    <li><span class="orders-by-status-name"><i class="status-dot confirmed"></i>Chờ nhận xe</span><span>12</span></li>
+                    <li><span class="orders-by-status-name"><i class="status-dot in-progress"></i>Chờ thanh toán</span><span>7</span></li>
+                    <li><span class="orders-by-status-name"><i class="status-dot completed"></i>Hoàn thành</span><span>101</span></li>
+                    <li><span class="orders-by-status-name"><i class="status-dot canceled"></i>Đã hủy</span><span>2</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="recent-orders">
+            <h2>Đơn thuê gần đây</h2>
+            <table class="recent-orders-table">
+                <thead>
+                    <tr>
+                        <th>Mã đơn</th>
+                        <th>Khách hàng</th>
+                        <th>Loại xe</th>
+                        <th>Trạm nhận</th>
+                        <th>Thời gian thuê</th>
+                        <th>Giá tiền</th>
+                        <th>Thanh toán</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>TM-012486</td>
+                        <td><span class="customer-name">Nguyễn Văn A</span><span class="customer-phone">0123456789</span></td>
+                        <td>Đạp xe điện</td>
+                        <td>Trạm 1</td>
+                        <td><span class="date">08/12</span> <span class="time">08:00 - 10:00</span> <span class="duration">(2 giờ)</span></td>
+                        <td>65.000 VNĐ</td>
+                        <td>Đã thanh toán</td>
+                        <td>Đang sử dụng</td>
+                        <td><button>Ẩn/Xem</button><button>...</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <main>
+            <!-- Nội dung chính của trang quản trị -->
+        </main>
+    </div>
+</body>
+</html>
