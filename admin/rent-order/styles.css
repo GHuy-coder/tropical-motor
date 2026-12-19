@@ -1,0 +1,19 @@
+.leftside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rightside {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+body {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+}

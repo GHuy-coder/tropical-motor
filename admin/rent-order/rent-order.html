@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="leftside">
+        <header>
+            <img src="" alt="" id="logo">
+        </header>
+
+            <span class="nav-item"><a href="#"> Tổng quan</a></span>
+            <span class="nav-item"><a href="#"> Đơn thuê xe</a></span>
+            <span class="nav-item"><a href="#"> Xe & thiết bị</a></span>
+            <span class="nav-item"><a href="#"> Trạm/Cửa hàng</a></span>
+            <span class="nav-item"><a href="#"> Giá & gói thuê</a></span>
+            <span class="nav-item"><a href="#"> Khách hàng</a></span>
+            <span class="nav-item"><a href="#"> Nhân viên</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+            <span class="nav-item"><a href="#"> Dashboard</a></span>
+    </div>
+
+
+    <div class="rightside">
+        <header>
+            <h1>Đơn thuê xe</h1>
+            <div class="time">
+                <span class="date">Thứ Ba, 08/12/2026</span>
+                <span class="update">Cập nhật lúc 08:41</span>
+            </div>
+            <navbar class="user-info">
+                <div class="user-destination">
+                    <a href="#">Tất cả trạm</a>
+                </div>
+                <span class="user-date"><a href="#">7 ngày gần nhất</a></span>
+                <span class="user-nofication"><a href="#">1</a></span>
+                <div class="user-account">
+                    <img src="" alt="">
+                    <div class="user-name">
+                        <span>Nguyễn Văn A</span>
+                        <span>Quản trị viên</span>
+                    </div>
+                </div>
+            </navbar>
+        </header>
+
+
+        <div class ="content-row-1">
+            <div class="content-tax">
+                <img src="" alt="">
+                <span class="content-label">Tổng đơn thuê</span>
+                <span class="content-value">186</span>
+                <span class="content-change">+12%</span>
+                <span class="content-change-label">so với 7 ngày trước</span>
+            </div>
+
+            <div class="completed-orders">
+                <img src="" alt="">
+                <span class="content-label">Hoàn thành</span>
+                <span class="content-value">101</span>
+                <span class="content-change">+18%</span>
+            </div>
+
+            <div class="still-renting">
+                <img src="" alt="">
+                <span class="content-label">Đang hoạt động</span>
+                <span class="content-value">64</span>
+                <span class="content-bar-process">+53%</span>
+            </div>
+
+            <div class="cancled-orders">
+                <img src="" alt="">
+                <span class="content-label">Đã hủy</span>
+                <span class="content-value-warning">21</span>
+            </div>
+        </div>
+
+
+        
+        <div class="recent-orders">
+            <h2>Danh sách đơn thuê</h2>
+            <button class="create-order"> + Tạo đơn thuê</button>
+            <div class="filter">
+                <button class="filter-button">Tất cả</button>
+                <button class="filter-button">Đang sử dụng</button>
+                <button class="filter-button">Chờ thanh toán</button>
+                <button class="filter-button">Hoàn thành</button>
+                <button class="filter-button">Đã hủy</button>
+            </div>
+            <div class="search-tool">
+                <input type="text" placeholder="Tìm kiếm theo mã đơn, tên khách hàng, SĐT...">
+                <select>
+                    <option value="all">Tất cả loại xe</option>
+                    <option value="station1">xe 1</option>
+                    <option value="station2">xe 2</option>
+                </select>
+                <select>
+                    <option value="all">Tất cả trạm</option>
+                    <option value="station1">Trạm 1</option>
+                    <option value="station2">Trạm 2</option>
+                </select>
+                <select>
+                    <option value="all">Tất cả thời gian</option>
+                    <option value="last7days">7 ngày gần nhất</option>
+                    <option value="last30days">30 ngày gần nhất</option>
+                </select>
+                <select>
+                    <option value="all">Bộ lọc khác</option>
+                    <option value="filter1">Bộ lọc 1</option>
+                    <option value="filter2">Bộ lọc 2</option>
+                </select>
+            </div>
+            <table class="recent-orders-table">
+                <thead>
+                    <tr>
+                        <th>Mã đơn</th>
+                        <th>Khách hàng</th>
+                        <th>Loại xe</th>
+                        <th>Trạm nhận</th>
+                        <th>Thời gian thuê</th>
+                        <th>Giá tiền</th>
+                        <th>Thanh toán</th>
+                        <th>Trạng thái</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>TM-012486</td>
+                        <td><span class="customer-name">Nguyễn Văn A</span><span class="customer-phone">0123456789</span></td>
+                        <td>Đạp xe điện</td>
+                        <td>Trạm 1</td>
+                        <td><span class="date">08/12</span> <span class="time">08:00 - 10:00</span> <span class="duration">(2 giờ)</span></td>
+                        <td>65.000 VNĐ</td>
+                        <td>Đã thanh toán</td>
+                        <td>Đang sử dụng</td>
+                        <td><button>Ẩn/Xem</button><button>...</button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+
+
+    </div>
+
+    
+
+
+</body>
